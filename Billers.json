@@ -1,0 +1,42 @@
+{
+  "data": {
+    "cable": [
+      { "name": "GOTV Nigeria", "identifier": "gotv-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180394/Gotv_Entertaining_Africa_ida5qDSAhF_1_gwzedr.svg" },
+      { "name": "DSTV Nigeria", "identifier": "dstv-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180440/Icon_yudex3.png" },
+      { "name": "Startimes", "identifier": "startimes-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180530/startimes-seeklogo_xctkkg.png" }
+    ],
+    "electricity": [
+      { "name": "Ikeja Electricity Smart Card", "identifier": "ikeja-electricity-smartcard-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179091/Ikeja_Electric_idaHG2Nxp3_1_keackf.jpg" },
+      { "name": "Abuja Electric Postpaid", "identifier": "abuja-electric-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179201/id-GHArGE__logos_v1k9mq.jpg" },
+      { "name": "Enugu Electricity Distribution Company Postpaid", "identifier": "enugu-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179255/Icon_nw3ged.jpg" },
+      { "name": "Benin Electric Prepaid", "identifier": "benin-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179325/id05MzIMMn_logos_w6yvsi.jpg" },
+      { "name": "Kedco Electric Postpaid", "identifier": "kedco-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179544/cropped-klogo2_l2tzrd.png" },
+      { "name": "Eko Electricity Distribution Company Prepaid", "identifier": "eko-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179625/idFfPKfkG1_1781179613146_en2yqn.png" },
+      { "name": "Eko Electric Postpaid", "identifier": "eko-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179625/idFfPKfkG1_1781179613146_en2yqn.png" },
+      { "name": "Ibadan Electric Postpaid", "identifier": "ibadan-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179707/IBEDC_idygEaOfXz_0_vtjmua.jpg" },
+      { "name": "Ibadan Electric Prepaid", "identifier": "ibadan-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179707/IBEDC_idygEaOfXz_0_vtjmua.jpg" },
+      { "name": "Enugu Electricity Distribution Company Prepaid", "identifier": "enugu-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179255/Icon_nw3ged.jpg" },
+      { "name": "Benin Electricity Distribution Company Postpaid", "identifier": "benin-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179325/id05MzIMMn_logos_w6yvsi.jpg" },
+      { "name": "Kedco Electric Prepaid", "identifier": "kedco-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179544/cropped-klogo2_l2tzrd.png" },
+      { "name": "Abuja Electric Prepaid", "identifier": "abuja-electric-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179201/id-GHArGE__logos_v1k9mq.jpg" },
+      { "name": "Jos Electric Postpaid", "identifier": "jos-electric-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179892/idRdZsQM-E_logos_pqsn3m.jpg" },
+      { "name": "Portharcourt Electric Prepaid", "identifier": "portharcourt-electric-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180090/images_zlidrj.jpg" },
+      { "name": "Portharcourt Electric Postpaid", "identifier": "portharcourt-electric-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180090/images_zlidrj.jpg" },
+      { "name": "Kaduna Electric Prepaid", "identifier": "kaduna-electric-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180173/Kaduna_Electric_idn0Ikbyql_1_gshfmv.jpg" },
+      { "name": "Kaduna Electric Postpaid", "identifier": "kaduna-electric-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180173/Kaduna_Electric_idn0Ikbyql_1_gshfmv.jpg" },
+      { "name": "Ikeja Electric Prepaid", "identifier": "ikeja-electricity-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179091/Ikeja_Electric_idaHG2Nxp3_1_keackf.jpg" },
+      { "name": "Ikeja Electric Postpaid", "identifier": "ikeja-electricity-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179091/Ikeja_Electric_idaHG2Nxp3_1_keackf.jpg" },
+      { "name": "Aba Electric Prepaid", "identifier": "aba-electric-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180269/apl-logo_ykq3go.jpg" },
+      { "name": "Aba Electric Postpaid", "identifier": "aba-electric-postpaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781180269/apl-logo_ykq3go.jpg" },
+      { "name": "Jos Electric Prepaid", "identifier": "jos-electric-prepaid-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781179892/idRdZsQM-E_logos_pqsn3m.jpg" }
+    ],
+    "data": [
+      { "name": "Smile", "identifier": "smile-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178523/idYmVZNFFh_logos_z7wy9p.png" },
+      { "name": "Spectranet", "identifier": "spectranet-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178624/idDzyWEeBu_logos_smrhu3.png" },
+      { "name": "MTN", "identifier": "mtn-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178736/MTN_Group_id6u4FvWmZ_0_xxfcqq.jpg" },
+      { "name": "GLO", "identifier": "glo-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178820/logo_eawdzq.png" },
+      { "name": "Airtel", "identifier": "airtel-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178884/Airtel_idtJR4wkRf_0_ityvpn.png" },
+      { "name": "9mobile", "identifier": "9mobile-data-ng", "logo": "https://res.cloudinary.com/dweovytuc/image/upload/v1781178972/id3emFozmP_logos_gbai4w.png" }
+    ]
+  }
+}
